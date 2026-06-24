@@ -1,0 +1,21 @@
+2026-06-16 10:48:48,958 [INFO] Loaded 9 companies from D:\Working\ai-lead-intelligence-platform\lead_scoring\customer_information.csv
+2026-06-16 10:48:48,958 [INFO] Output  → D:\Working\ai-lead-intelligence-platform\lead_scoring\scored_leads.csv
+2026-06-16 10:48:48,959 [INFO] Model   → gemma3:4b  |  Ollama: http://localhost:11434/api/generate
+2026-06-16 10:48:49,340 [WARNING] Scrape issue for Marble Plus Pty Ltd: SCRAPE_HTTP_ERROR: 403 Client Error: Forbidden for url: https://www.marbleplus.com.au/
+2026-06-16 10:51:55,181 [INFO] Done. 9 rows written to D:\Working\ai-lead-intelligence-platform\lead_scoring\scored_leads.csv
+2026-06-16 11:00:45,751 [INFO] Loaded 9 companies from D:\Working\ai-lead-intelligence-platform\lead_scoring\customer_information.csv
+2026-06-16 11:00:45,752 [INFO] Output  → D:\Working\ai-lead-intelligence-platform\lead_scoring\scored_leads.csv
+2026-06-16 11:00:45,752 [INFO] Model   → gemma3:4b  |  Ollama: http://localhost:11434/api/generate
+2026-06-16 11:00:46,179 [WARNING] HTTP 403 for https://www.marbleplus.com.au/ — retrying in 2s with new User-Agent (attempt 1/3)
+2026-06-16 11:00:48,462 [WARNING] HTTP 403 for https://www.marbleplus.com.au/ — retrying in 4s with new User-Agent (attempt 2/3)
+2026-06-16 11:00:52,743 [WARNING] HTTP 403 for https://www.marbleplus.com.au/ — retrying in 8s with new User-Agent (attempt 3/3)
+2026-06-16 11:00:52,744 [WARNING] Scrape issue for Marble Plus Pty Ltd: SCRAPE_ERROR after 3 attempts: 
+2026-06-16 11:01:44,255 [WARNING] HTTP 403 for https://www.stonecraft.com.au/ — retrying in 2s with new User-Agent (attempt 1/3)
+2026-06-16 11:02:41,869 [INFO] Done. 9 rows written to D:\Working\ai-lead-intelligence-platform\lead_scoring\scored_leads.csv
+2026-06-16 11:07:34,902 [INFO] Loaded 9 companies from D:\Working\ai-lead-intelligence-platform\lead_scoring\customer_information.csv
+2026-06-16 11:07:34,902 [INFO] Output  → D:\Working\ai-lead-intelligence-platform\lead_scoring\scored_leads.csv
+2026-06-16 11:07:34,902 [INFO] Model   → gemma3:4b  |  Ollama: http://localhost:11434/api/generate
+2026-06-16 11:07:35,257 [WARNING] HTTP 403 for https://www.marbleplus.com.au/ — retrying in 2s with new User-Agent (attempt 1/3)
+2026-06-16 11:08:10,286 [WARNING] HTTP 403 for https://attilasnaturalstone.com.au/ — retrying in 2s with new User-Agent (attempt 1/3)
+2026-06-16 11:08:12,991 [WARNING] HTTP 403 for https://attilasnaturalstone.com.au/ — retrying in 4s with new User-Agent (attempt 2/3)
+2026-06-16 11:09:01,119 [INFO] Done. 9 rows written to D:\Working\ai-lead-intelligence-platform\lead_scoring\scored_leads.csv

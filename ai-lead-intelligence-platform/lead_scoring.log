@@ -1,0 +1,20 @@
+2026-06-23 19:09:38,103 [INFO] Loaded 9 companies from D:\Working\ai-lead-intelligence-platform\lead_scoring\customer_information.csv
+2026-06-23 19:09:38,103 [INFO] Output  → D:\Working\ai-lead-intelligence-platform\lead_scoring\scored_leads.csv
+2026-06-23 19:09:38,103 [INFO] Model   → gemma3:4b  |  Ollama: http://localhost:11434/api/generate
+2026-06-23 19:09:46,217 [WARNING] Playwright not installed — skipping JS-render fallback.
+2026-06-23 19:09:46,217 [WARNING] Scrape failed for Marble Plus Pty Ltd (SCRAPE_ERROR: all strategies failed for https://www.marbleplus.com.au/) — analyzing from name/URL only.
+2026-06-23 19:10:20,062 [INFO] Scraped homepage [requests]: https://www.paveworld.com.au/
+2026-06-23 19:10:42,624 [INFO] Scraped homepage [requests]: https://www.stonecraft.com.au/
+2026-06-23 19:10:49,565 [INFO] Scraped homepage [requests]: https://attilasnaturalstone.com.au/
+2026-06-23 19:10:54,268 [ERROR] JSON parse failed. Raw LLM response:
+{
+2026-06-23 19:10:54,268 [ERROR] Error processing 'Attila's Natural Stone': No valid JSON found in LLM response.
+2026-06-23 19:10:55,970 [INFO] Scraped homepage [requests]: https://aushenstone.com.au/
+2026-06-23 19:11:17,394 [INFO] Scraped homepage [requests]: https://www.stonedepot.com.au/
+2026-06-23 19:11:23,757 [INFO] Scraped homepage [requests]: https://www.simonsseconds.com.au/?srsltid=AfmBOorwudGsQd2IgNAmrKnfwTd6Q-z4BrdtHZYhzgRiOWDYwKYGEQSB
+2026-06-23 19:11:28,426 [ERROR] JSON parse failed. Raw LLM response:
+{
+2026-06-23 19:11:28,426 [ERROR] Error processing 'Simons Seconds': No valid JSON found in LLM response.
+2026-06-23 19:11:30,090 [INFO] Scraped homepage [requests]: https://www.stonecentral.com.au/?srsltid=AfmBOoo1ggi_LzWC5GcqNOPTBgxEYqWUu-wSr81bGHLiNfY-I2xE2rxx
+2026-06-23 19:11:36,467 [INFO] Scraped homepage [requests]: https://www.yarrabeestone.com.au/
+2026-06-23 19:11:42,402 [INFO] Done. 9 rows written to D:\Working\ai-lead-intelligence-platform\lead_scoring\scored_leads.csv
